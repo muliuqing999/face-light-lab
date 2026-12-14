@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复杂光照下的人脸检测</title>
+<link rel="icon" href="data:,"><meta name="theme-color" content="#102f3c">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><strong><span class="mark">◉</span> 计算机视觉实验室</strong><button id="share">分享网页</button></div></header>
+<main class="wrap">
+<h1>复杂光照下的人脸检测</h1>
+<p class="intro">用同一张照片比较增强前后的人脸框。照片只在本机处理，不会上传到服务器。</p>
+<nav aria-label="实验类型"><button id="images" aria-pressed="true">图片实验</button><button id="movies" aria-pressed="false">视频演示</button></nav>
+<section id="experiment">
+<div class="controls">
+<h2>检测设置</h2>
+<label>检测器<select id="model"><option>YuNet</option><option>Haar</option></select></label>
+<label>增强方法<select id="method"><option>Gamma</option><option>CLAHE</option><option>Retinex</option><option>原图</option></select></label>
+<label class="range"><span id="th">分数阈值</span><output id="value" for="threshold">0.90</output><input type="range" id="threshold" min="0.05" max="0.95" step="0.05" value="0.90"></label>
+<button id="run" class="solid" disabled>正在载入模型…</button>
+<p id="tip">试着把阈值从 0.90 调到 0.70，再次检测，观察左图的人脸框。</p>
+</div>
+<div class="view">
+<div class="bar"><h2 id="title">内置暗光样例</h2><div class="actions"><button id="restore">恢复样例</button><button id="choose">选择照片</button><input type="file" accept="image/*" hidden id="file"></div></div>
+<div class="pair">
+<figure><canvas width="512" height="512" id="left" aria-label="增强前检测结果"></canvas><figcaption>增强前 <b id="a"></b></figcaption></figure>
+<figure><canvas width="512" height="512" id="right" aria-label="增强后检测结果"></canvas><figcaption id="caption"><span id="treatment">Gamma 增强后</span> <b id="b"></b></figcaption></figure>
+</div>
+<p id="status" role="status">首次打开需加载约 11 MB 的检测组件，请稍候。</p>
+<div class="actions" id="export" hidden><button id="save">保存对比图</button><button id="json">导出检测记录</button></div>
+</div></section>
+<section id="film" hidden>
+<h2>光照变化时，人脸框能一直保留吗？</h2>
+<p>左边是原始画面，右边经过 Gamma 增强。播放到画面变暗时，观察两侧的黄色框。</p>
+<video id="video" playsinline controls muted loop preload="none" src="video_export.mp4"></video>
+<div class="bar"><p>YuNet · 阈值 0.70 · 48 帧 · 4 秒</p><a download href="video_export.mp4">保存对比视频</a></div>
+<p>这段预录视频由同一张 NASA 照片改变曝光生成。用它验证逐帧检测与导出，无法代表真实夜间视频的检测精度。</p>
+</section>
+<footer><details><summary>实验说明与资料来源</summary>
+<p>只检测人脸位置，不识别身份。请仅使用本人或获得授权的照片。选择照片后，长边最多缩放至 960 像素，坐标以处理后的图片为准。框上显示的数字为模型给出的检测分数。Haar 使用邻居数筛选，不输出分数。</p>
+<p>本页面用 OpenCV.js 执行推理。Gamma 指数为 0.45，CLAHE 作用于 Lab 亮度通道，单尺度 Retinex 的高斯标准差为 24。设备和解码器不同，得分可能略有差异。</p>
+<p>样图来自 <a href="https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut">NASA / scikit-image</a>。检测器来自 <a href="https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet">OpenCV Zoo</a> 与 OpenCV。查看 <a href="YuNet-LICENSE.txt">YuNet 许可</a>、<a href="haarcascade_frontalface_default.xml">Haar 模型与许可</a>、<a href="opencv-license.txt">OpenCV.js 许可</a>。</p>
+</details></footer>
+</main>
+<script src="app.js"></script>
+</body></html>

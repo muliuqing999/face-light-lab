@@ -1,0 +1,78 @@
+{
+  "opencv": "4.10.0",
+  "image": "astronaut.png",
+  "image_sha256": "2418889d0d83962d51facc3832b55cf1849690018a1e873d1c551146555cd02f",
+  "detector": "haar",
+  "settings": {
+    "min_neighbors": 5,
+    "scale_factor": 1.1,
+    "min_size": [
+      24,
+      24
+    ]
+  },
+  "dark_factor": 0.06,
+  "gamma_exponent": 0.45,
+  "clahe_clip_limit": 2.0,
+  "clahe_tile_size": [
+    8,
+    8
+  ],
+  "retinex_sigma": 24,
+  "retinex_percentiles": [
+    1,
+    99
+  ],
+  "results": [
+    {
+      "condition": "Original",
+      "detections": [
+        {
+          "xywh": [
+            177,
+            66,
+            95,
+            95
+          ],
+          "score": null
+        }
+      ]
+    },
+    {
+      "condition": "Darkened",
+      "detections": []
+    },
+    {
+      "condition": "Gamma",
+      "detections": [
+        {
+          "xywh": [
+            170,
+            62,
+            108,
+            108
+          ],
+          "score": null
+        }
+      ]
+    },
+    {
+      "condition": "CLAHE",
+      "detections": []
+    },
+    {
+      "condition": "SSR",
+      "detections": [
+        {
+          "xywh": [
+            174,
+            65,
+            102,
+            102
+          ],
+          "score": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.streamlit/secrets.toml
+*.zip
+*.doc*
+*.ppt*
+*.pdf
+.deps/
+.vscode/
+.idea/
+.DS_Store
+outputs/
+*.log
