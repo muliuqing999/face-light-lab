@@ -14,3 +14,36 @@ output{float:right;color:var(--accent);font:600 18px monospace}input[type=range]
 .solid,#choose{background:var(--accent);color:white;border-color:var(--accent)}.solid{width:100%;font-size:17px}.solid:hover,#choose:hover{background:#005764}#tip,footer,#status,#film p{font-size:15px}#tip{margin-bottom:0}#status{margin:14px 0 0}#export{justify-content:flex-start;margin-top:14px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:17px}figure{margin:0}canvas,video{display:block;width:100%;height:auto;border-radius:8px;background:#0a1d27;object-fit:contain;max-height:58vh}figcaption{margin-top:8px;font-weight:600;font-size:15px;gap:0}b{color:var(--accent)}footer{padding:22px 0 38px;color:var(--sub)}summary{cursor:pointer}video{max-width:900px;margin:auto}#film .bar{margin:14px auto 0;max-width:900px}
 @media(max-width:850px){.wrap{padding:0 16px}#experiment{display:flex;flex-direction:column;gap:14px}.view,.controls{width:100%}.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls h2,.range,#tip,.solid{grid-column:span 2}.controls h2{display:none}label,#tip{margin:0}.controls,.view,#film{padding:15px}h2{font-size:18px}.pair{gap:9px}.bar h2{font-size:16px}header .wrap{height:58px}nav{margin-bottom:14px}h1{margin-top:16px}.intro{font-size:15px}.actions{gap:6px}.actions button{font-size:14px;padding:8px 10px}figcaption{font-size:14px;display:block}figcaption b{display:block}#tip{font-size:14px}.bar{gap:8px}#title{max-width:100%}canvas{max-height:47vh}}
+/* Keep the two results in view on a classroom projector. */
+.samples{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
+.scene-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;flex:1 1 600px}
+.scene-list button{display:flex;align-items:center;gap:12px;min-width:0;padding:5px 9px;text-align:left;font-size:16px;color:var(--ink)}
+.scene-list img{width:46px;height:46px;border-radius:4px;object-fit:cover}
+.scene-list [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+.preset{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.preset label,.preset button{margin:0;font-size:14px;cursor:pointer}
+.preset input{vertical-align:middle;margin:0 6px 2px 0;accent-color:var(--accent);width:16px;height:16px}
+#legacy{padding:4px 8px;border:0;background:transparent;text-decoration:underline;text-underline-offset:4px}
+#legacy[aria-pressed=true]{background:#d5e9ea}
+#observe{margin:6px 0;line-height:1.45;font-size:15px}
+#experiment{row-gap:15px}
+:focus-visible{outline:3px solid #ae5519;outline-offset:3px}
+@media(min-width:851px){
+ header .wrap{height:52px}h1{font-size:30px;margin:12px 0 0}.intro{margin:0 0 5px}
+ nav{margin-bottom:12px}nav button{padding:6px 0}
+ .controls,.view{padding:15px 18px}.pair{margin-top:10px}
+ canvas{max-height:46vh}.controls label{margin:12px 0}
+}
+@media(max-width:1050px){
+ .samples{width:100%;gap:3px}.preset{width:100%}.scene-list{flex-basis:100%}
+}
+@media(max-width:850px){
+ .samples{order:0}.view{order:1}.controls{order:2}
+ .scene-list{gap:6px}.scene-list button{flex-direction:column;gap:2px;padding:4px 1px;font-size:14px;text-align:center}
+ .scene-list img{width:42px;height:42px}.preset{gap:2px;flex-wrap:wrap}.preset label,.preset button{font-size:13px}
+ .intro{margin-bottom:3px}h1{margin-top:9px}nav{margin-bottom:10px}
+ .pair{margin-top:7px}#experiment{row-gap:8px}
+ #observe,#status{font-size:14px}#status{margin-top:7px}
+ .view,.controls{padding:12px}#export{margin-top:8px}
+ .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
