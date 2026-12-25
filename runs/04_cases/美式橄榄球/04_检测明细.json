@@ -1,0 +1,47 @@
+{
+  "dataset": "WIDER FACE validation",
+  "source": "WIDER_val/images/36--Football/36_Football_americanfootball_ball_36_693.jpg",
+  "detector": "YuNet",
+  "score_threshold": 0.7,
+  "iou_threshold": 0.5,
+  "inference_width": 960,
+  "inference_height": 837,
+  "bbox_format": "x, y, width, height, pixels in original image",
+  "outcomes": {
+    "None": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "detections": []
+    },
+    "CLAHE": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 5,
+      "detections": [
+        {
+          "xywh": [
+            659.3768880208333,
+            287.0601245146356,
+            62.654744466145836,
+            90.21441866420076
+          ],
+          "score": 0.7432687282562256,
+          "match": "FP",
+          "new_after_clahe": true
+        },
+        {
+          "xywh": [
+            591.65078125,
+            580.3352477371052,
+            69.30633951822917,
+            79.67253129200269
+          ],
+          "score": 0.7227246761322021,
+          "match": "FP",
+          "new_after_clahe": true
+        }
+      ]
+    }
+  }
+}

@@ -10,7 +10,7 @@ from media_pipeline import decode_image, make_detector, png_bytes, process_image
 
 ROOT = Path(__file__).resolve().parent
 MODES = {'不增强': 'None', 'Gamma': 'Gamma', 'CLAHE': 'CLAHE', '单尺度 Retinex': 'Retinex'}
-st.set_page_config(page_title='光照条件下的人脸检测', page_icon='◩', layout='wide')
+st.set_page_config(page_title='复杂光照条件下的人脸检测', page_icon='◩', layout='wide')
 cv2.setNumThreads(2)
 st.markdown('''<style>
     .stApp { background: #edf2f4; color: #152e3e; }
@@ -22,7 +22,7 @@ st.markdown('''<style>
     .stDownloadButton button { border-color: #6890a3; }
 </style>''', unsafe_allow_html=True)
 
-st.title('光照条件下的人脸检测')
+st.title('复杂光照条件下的人脸检测')
 st.caption('同一输入，比较增强前后的检测框。')
 main, options = st.columns([7, 3], gap='large')
 with options:
@@ -39,6 +39,10 @@ with main:
     suffixes = ['jpg', 'jpeg', 'png', 'webp'] if input_type == '图片' else ['mp4', 'avi', 'mov', 'mkv']
     uploaded = st.file_uploader('选择素材', type=suffixes)
     use_demo = st.checkbox('使用内置样例', value=True)
+    samples = {'低照度（原实验）':'astronaut_dark.png','正常光照':'astronaut.png','逆光':'backlight.png','低照度':'low.png','局部强光':'glare.png','光照不均':'uneven.png'}
+    if use_demo and input_type == '图片':
+        sample = st.selectbox('样例光照条件', tuple(samples))
+        st.caption('除正常光照外均为同一公开样图的模拟结果。')
     start = st.button('开始检测', type='primary')
 
 if start:
@@ -52,7 +56,7 @@ if start:
         mode = MODES[enhancement]
         metadata = {'detector': detector_name, 'enhancement': mode, 'threshold': threshold}
         if input_type == '图片':
-            contents = uploaded.getvalue() if uploaded else (ROOT / 'data' / 'astronaut_dark.png').read_bytes()
+            contents = uploaded.getvalue() if uploaded else (ROOT / 'data' / samples[sample]).read_bytes()
             before, after, boxes_before, boxes_after = process_image(decode_image(contents), detector, mode)
             metadata.update({'before': boxes_before, 'after': boxes_after, 'coordinate_format': 'xywh on output image'})
             st.session_state.detection_result = {'kind': 'image', 'before': png_bytes(before),

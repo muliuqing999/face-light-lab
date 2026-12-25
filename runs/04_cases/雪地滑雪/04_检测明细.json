@@ -1,0 +1,41 @@
+{
+  "image": "39--Ice_Skating/39_Ice_Skating_iceskiing_39_668.jpg",
+  "threshold": 0.7,
+  "iou": 0.5,
+  "original_hw": [
+    679,
+    1024
+  ],
+  "inference_hw": [
+    637,
+    960
+  ],
+  "None": {
+    "csv_row": 1418,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "detections": [],
+    "max_iou": []
+  },
+  "CLAHE": {
+    "csv_row": 1422,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "detections": [
+      {
+        "xywh": [
+          570.7362670898438,
+          376.8094787597656,
+          27.686914443969727,
+          31.294950485229492
+        ],
+        "score": 0.7995501160621643
+      }
+    ],
+    "max_iou": [
+      0.8611978201918976
+    ]
+  }
+}

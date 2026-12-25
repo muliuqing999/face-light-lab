@@ -1,0 +1,453 @@
+[
+  {
+    "scene": "backlight",
+    "enhancement": "None",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.52127075195312,
+          62.63331604003906,
+          93.12986755371094,
+          112.21771240234375
+        ],
+        "score": 0.9215371012687683
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "None",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "Gamma",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          175.65151977539062,
+          62.245880126953125,
+          94.44570922851562,
+          113.90267944335938
+        ],
+        "score": 0.9234702587127686
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "Gamma",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          174,
+          65,
+          98,
+          98
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "CLAHE",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.45266723632812,
+          63.473716735839844,
+          92.79512023925781,
+          112.42324829101562
+        ],
+        "score": 0.9274588823318481
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "CLAHE",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          176,
+          65,
+          97,
+          97
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "Retinex",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.02047729492188,
+          65.37007141113281,
+          93.20174407958984,
+          109.70282745361328
+        ],
+        "score": 0.9245279431343079
+      }
+    ]
+  },
+  {
+    "scene": "backlight",
+    "enhancement": "Retinex",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          172,
+          64,
+          102,
+          102
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "None",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.62515258789062,
+          62.345890045166016,
+          93.37785339355469,
+          112.7319107055664
+        ],
+        "score": 0.9182876348495483
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "None",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "low",
+    "enhancement": "Gamma",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.18817138671875,
+          62.59447479248047,
+          94.22430419921875,
+          114.05137634277344
+        ],
+        "score": 0.9236131310462952
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "Gamma",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          174,
+          65,
+          99,
+          99
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "CLAHE",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.7767791748047,
+          62.205299377441406,
+          92.8373031616211,
+          113.57608032226562
+        ],
+        "score": 0.9281049370765686
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "CLAHE",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          175,
+          64,
+          98,
+          98
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "Retinex",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          175.81736755371094,
+          63.59028244018555,
+          93.20427703857422,
+          111.41602325439453
+        ],
+        "score": 0.9253890514373779
+      }
+    ]
+  },
+  {
+    "scene": "low",
+    "enhancement": "Retinex",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          174,
+          66,
+          98,
+          98
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "glare",
+    "enhancement": "None",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          175.77247619628906,
+          65.86666107177734,
+          95.38037109375,
+          113.20387268066406
+        ],
+        "score": 0.8459131121635437
+      }
+    ]
+  },
+  {
+    "scene": "glare",
+    "enhancement": "None",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "glare",
+    "enhancement": "Gamma",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          175.84063720703125,
+          66.03984832763672,
+          95.27654266357422,
+          112.72906494140625
+        ],
+        "score": 0.8348062038421631
+      }
+    ]
+  },
+  {
+    "scene": "glare",
+    "enhancement": "Gamma",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "glare",
+    "enhancement": "CLAHE",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          175.73367309570312,
+          61.12854766845703,
+          90.37125396728516,
+          117.82585144042969
+        ],
+        "score": 0.7994760870933533
+      }
+    ]
+  },
+  {
+    "scene": "glare",
+    "enhancement": "CLAHE",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "glare",
+    "enhancement": "Retinex",
+    "detector": "YuNet",
+    "boxes": []
+  },
+  {
+    "scene": "glare",
+    "enhancement": "Retinex",
+    "detector": "Haar",
+    "boxes": []
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "None",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          177.8822784423828,
+          60.30599594116211,
+          93.3214111328125,
+          116.86775970458984
+        ],
+        "score": 0.9201461672782898
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "None",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          200,
+          77,
+          73,
+          73
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "Gamma",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.78350830078125,
+          61.20657730102539,
+          94.35127258300781,
+          115.87621307373047
+        ],
+        "score": 0.9205294251441956
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "Gamma",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          193,
+          73,
+          82,
+          82
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "CLAHE",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          179.0518798828125,
+          61.1981086730957,
+          89.8816146850586,
+          115.11186981201172
+        ],
+        "score": 0.924556314945221
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "CLAHE",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          191,
+          73,
+          81,
+          81
+        ],
+        "score": null
+      },
+      {
+        "xywh": [
+          208,
+          54,
+          71,
+          71
+        ],
+        "score": null
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "Retinex",
+    "detector": "YuNet",
+    "boxes": [
+      {
+        "xywh": [
+          176.97616577148438,
+          63.07126998901367,
+          91.85462188720703,
+          112.54363250732422
+        ],
+        "score": 0.9242383241653442
+      }
+    ]
+  },
+  {
+    "scene": "uneven",
+    "enhancement": "Retinex",
+    "detector": "Haar",
+    "boxes": [
+      {
+        "xywh": [
+          181,
+          66,
+          96,
+          96
+        ],
+        "score": null
+      }
+    ]
+  }
+]
